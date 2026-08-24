@@ -19,9 +19,9 @@ install-tools:
 .PHONY: gen
 gen:
 	@echo "Generating gRPC Go code..."
-	protoc --go_out=. --go_opt=module=github.com/penguinpoweredapps/boilerplate \
-	       --go-grpc_out=. --go-grpc_opt=module=github.com/penguinpoweredapps/boilerplate \
-	       proto/boilerplate.proto
+	protoc --go_out=. --go_opt=module=github.com/penguinpoweredapps/bloodpressure \
+	       --go-grpc_out=. --go-grpc_opt=module=github.com/penguinpoweredapps/bloodpressure \
+	       proto/bp.proto
 
 # Build the client and server binaries
 .PHONY: build
