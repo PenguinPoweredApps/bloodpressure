@@ -1,0 +1,22 @@
+syntax = "proto3";
+
+package bp;
+
+// This tells protoc where to place the generated Go files
+option go_package = "github.com/penguinpoweredapps/bloodpressure/proto";
+
+service BloodPressureService {
+  rpc RecordBloodPressure (RecordRequest) returns (RecordResponse);
+}
+
+message RecordRequest {
+  string day = 1; 
+  int32 top_level = 2; 
+  int32 bottom_level = 3; 
+  int32 heart_beat = 4;
+}
+
+message RecordResponse {
+  bool success = 1;
+  string message = 2;
+}
