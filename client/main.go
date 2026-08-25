@@ -15,7 +15,7 @@ import (
 )
 
 func main() {
-	dayFlag := flag.String("day", time.Now().Format("2006-01-02"), "Date of the record in YYYY-MM-DD format (defaults to today)")
+	dayFlag := flag.String("day", time.Now().Format("01-02-2006"), "Date of the record in DD-MM-YYYY format (defaults to today)")
 	topFlag := flag.Int("top", 0, "Top level (Systolic) blood pressure")
 	bottomFlag := flag.Int("bottom", 0, "Bottom level (Diastolic) blood pressure")
 	heartFlag := flag.Int("heart", 0, "Heart beat (bpm)")

@@ -41,7 +41,7 @@ func (s *server) RecordBloodPressure(ctx context.Context, req *pb.RecordRequest)
 	}
 
 	if stat.Size() == 0 {
-		if err := writer.Write([]string{"Day", "Top Level", "Bottom Level", "Heart Beat"}); err != nil {
+		if err := writer.Write([]string{"Day", "Systolic", "Diastolic", "Heart Beat"}); err != nil {
 			return nil, fmt.Errorf("failed to write headers: %w", err)
 		}
 	}
